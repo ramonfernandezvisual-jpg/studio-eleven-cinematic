@@ -82,7 +82,7 @@ function Index() {
     </header>
     <main>
       <section ref={hero} id="inicio" className="hero" aria-label={t.hero.aria}>
-        <div className="hero-background">{hasTrailer && <video ref={backgroundVideo} src="/trailer.mp4" autoPlay muted loop playsInline preload="metadata" aria-hidden="true" onError={(event) => { event.currentTarget.hidden = true; }} />}</div>
+        <div className="hero-background">{hasTrailer && <video ref={backgroundVideo} src="/trailer.mp4" poster="/hero-poster.jpg" autoPlay muted loop playsInline preload="metadata" aria-hidden="true" onError={(event) => { event.currentTarget.hidden = true; }} />}</div>
         <div className="hero-shade" />
         <div className="hero-text">
           <h1 className="h1 hero-enter">{t.hero.title}</h1>
