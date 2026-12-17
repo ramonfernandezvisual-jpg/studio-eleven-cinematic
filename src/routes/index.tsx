@@ -18,6 +18,9 @@ export const Route = createFileRoute("/")({
     { name: "twitter:card", content: "summary_large_image" },
     { property: "og:image", content: "https://studioelevencinematic.com/og.jpg" },
     { name: "twitter:image", content: "https://studioelevencinematic.com/og.jpg" },
+    { property: "og:url", content: "https://studioelevencinematic.com/" },
+  ], links: [
+    { rel: "canonical", href: "https://studioelevencinematic.com/" },
   ] }), component: Index,
 });
 const trailerFiles = import.meta.glob("/public/*.mp4");
