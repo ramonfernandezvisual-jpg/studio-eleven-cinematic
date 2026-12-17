@@ -6,7 +6,7 @@ const ids = () => projects.map(({ id }) => id);
 
 describe("project configuration", () => {
   it("keeps the requested six projects in the gallery order", () => {
-    expect(titles()).toEqual(["THE SILENCE GUARDS", "Drugstore", "Barcino Nº 29", "Nico and the Roof Monster", "27 | Wes Anderson Style Short Film", "The perfect plan"]);
+    expect(titles()).toEqual(["THE SILENT GUARDS", "Drugstore", "Barcino Nº 29", "Nico and the Roof Monster", "27 | Wes Anderson Style Short Film", "The perfect plan"]);
   });
   it("puts Drugstore in the second slot and Nico in the fourth", () => {
     expect(ids().slice(1, 4)).toEqual(["drugstore", "barcino", "nico"]);
