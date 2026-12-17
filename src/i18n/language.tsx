@@ -1,8 +1,8 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
 import { LANGUAGE_KEY, resolveLocale, translations, type Locale } from "./translations";
-const LanguageContext = createContext({ locale: "es" as Locale, t: translations.es as (typeof translations)[Locale], changeLocale: (_locale: Locale) => {} });
+const LanguageContext = createContext({ locale: "en" as Locale, t: translations.en as (typeof translations)[Locale], changeLocale: (_locale: Locale) => {} });
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocale] = useState<Locale>("es");
+  const [locale, setLocale] = useState<Locale>("en");
   useEffect(() => {
     let saved: string | null = null;
     try { saved = localStorage.getItem(LANGUAGE_KEY); } catch { /* Storage may be disabled. */ }

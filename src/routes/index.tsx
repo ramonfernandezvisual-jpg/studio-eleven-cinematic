@@ -10,10 +10,10 @@ import { translations } from "@/i18n/translations";
 import { site } from "@/config/site";
 export const Route = createFileRoute("/")({
   head: () => ({ meta: [
-    { title: translations.es.meta.title },
-    { name: "description", content: translations.es.meta.description },
-    { property: "og:title", content: translations.es.meta.title },
-    { property: "og:description", content: translations.es.meta.description },
+    { title: translations.en.meta.title },
+    { name: "description", content: translations.en.meta.description },
+    { property: "og:title", content: translations.en.meta.title },
+    { property: "og:description", content: translations.en.meta.description },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },
     { property: "og:image", content: "https://studioelevencinematic.com/og.jpg" },
