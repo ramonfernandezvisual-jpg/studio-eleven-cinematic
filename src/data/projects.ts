@@ -4,6 +4,7 @@ const wesPoster = "/posters/wes-poster.webp";
 const nicoPoster = "/posters/nico-poster.webp";
 const barcinoPoster = "/posters/barcino-poster.webp";
 const perfectPlanPoster = "/posters/perfect-plan-poster.webp";
+const alaskaPoster = "/posters/alaska-poster.webp";
 import type { Locale } from "@/i18n/translations";
 export interface Project {
   id: string;
@@ -15,6 +16,7 @@ export interface Project {
 }
 export const TRAILER_FULL_URL = "";
 export const projects: Project[] = [
+  { id: "alaska", title: "Alaska", tag: { es: "Film conceptual", en: "Concept film" }, format: "horizontal", videoUrl: "https://youtu.be/G11BblvZS8k", poster: alaskaPoster },
   { id: "silence-guards", title: "THE SILENT GUARDS", tag: { es: "Spot · Perfume", en: "Ad · Perfume" }, format: "vertical", videoUrl: "https://youtube.com/shorts/AgrxLTd_xc4", poster: silencePoster },
   { id: "drugstore", title: "Drugstore", tag: { es: "Spot · Homenaje a Levi's", en: "Ad · Levi's homage" }, format: "horizontal", videoUrl: "https://youtu.be/TAa3UVsvlIM", poster: drugstorePoster },
   { id: "barcino", title: "Barcino Nº 29", tag: { es: "Spot · Perfume", en: "Ad · Perfume" }, format: "horizontal", videoUrl: "https://youtu.be/4Y3LLGwufhk", poster: barcinoPoster },
