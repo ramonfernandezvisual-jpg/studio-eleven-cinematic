@@ -4,6 +4,7 @@ const wesPoster = "/posters/wes-poster.webp";
 const nicoPoster = "/posters/nico-poster.webp";
 const barcinoPoster = "/posters/barcino-poster.webp";
 const perfectPlanPoster = "/posters/perfect-plan-poster.webp";
+const alaskaPoster = "/posters/alaska-poster.webp";
 import type { Locale } from "@/i18n/translations";
 export interface Project {
   id: string;
@@ -21,6 +22,7 @@ export const projects: Project[] = [
   { id: "nico", title: "Nico and the Roof Monster", tag: { es: "Corto animado", en: "Animated short" }, format: "horizontal", videoUrl: "https://youtu.be/5uAEyZtJidI", poster: nicoPoster },
   { id: "wes", title: "27 | Wes Anderson Style Short Film", tag: { es: "Corto", en: "Short film" }, format: "horizontal", videoUrl: "https://youtu.be/Z6_exORVQ-A", poster: wesPoster },
   { id: "moda-arquitectura", title: "The perfect plan", tag: { es: "Fashion film", en: "Fashion film" }, format: "horizontal", videoUrl: "https://youtu.be/Q1xH6IFF5kc", poster: perfectPlanPoster },
+  { id: "alaska", title: "Alaska", tag: { es: "Film conceptual", en: "Concept film" }, format: "horizontal", videoUrl: "https://youtu.be/G11BblvZS8k", poster: alaskaPoster },
 ];
 export function youtubeId(url: string): string {
   try {
