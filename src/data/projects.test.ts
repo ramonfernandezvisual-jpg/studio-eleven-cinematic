@@ -5,17 +5,17 @@ const titles = () => projects.map(({ title }) => title);
 const ids = () => projects.map(({ id }) => id);
 
 describe("project configuration", () => {
-  it("keeps the requested seven projects in the gallery order", () => {
-    expect(titles()).toEqual(["THE SILENT GUARDS", "Drugstore", "Barcino Nº 29", "Nico and the Roof Monster", "27 | Wes Anderson Style Short Film", "The perfect plan", "Alaska"]);
+  it("keeps the requested seven projects in the gallery order, Alaska first", () => {
+    expect(titles()).toEqual(["Alaska", "THE SILENT GUARDS", "Drugstore", "Barcino Nº 29", "Nico and the Roof Monster", "27 | Wes Anderson Style Short Film", "The perfect plan"]);
   });
-  it("puts Drugstore in the second slot and Nico in the fourth", () => {
-    expect(ids().slice(1, 4)).toEqual(["drugstore", "barcino", "nico"]);
+  it("puts Alaska first, then Drugstore in the third slot and Nico in the fifth", () => {
+    expect(ids().slice(2, 5)).toEqual(["drugstore", "barcino", "nico"]);
   });
   it("uses vertical format only for Silence Guards", () => {
     expect(projects.filter(({ format }) => format === "vertical").map(({ id }) => id)).toEqual(["silence-guards"]);
   });
   it("has playable links for every project", () => {
-    expect(projects.filter(({ videoUrl }) => videoUrl !== "").map(({ id }) => id)).toEqual(["silence-guards", "drugstore", "barcino", "nico", "wes", "moda-arquitectura", "alaska"]);
+    expect(projects.filter(({ videoUrl }) => videoUrl !== "").map(({ id }) => id)).toEqual(["alaska", "silence-guards", "drugstore", "barcino", "nico", "wes", "moda-arquitectura"]);
   });
   it("gives The perfect plan the requested link, English name, fashion film category and cover", () => {
     const plan = projects.find((p) => p.id === "moda-arquitectura");
