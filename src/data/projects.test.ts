@@ -29,8 +29,8 @@ describe("project configuration", () => {
   it("gives Alaska its YouTube link, concept film category and cover", () => {
     const alaska = projects.find((p) => p.id === "alaska");
     expect(alaska?.tag).toEqual({ es: "Film conceptual", en: "Concept film" });
-    expect(alaska?.videoUrl).toBe("https://youtu.be/G11BblvZS8k");
-    expect(youtubeId("https://youtu.be/G11BblvZS8k")).toBe("G11BblvZS8k");
+    expect(alaska?.videoUrl).toBe("https://youtu.be/Dd9jKF6iv1Y");
+    expect(youtubeId("https://youtu.be/Dd9jKF6iv1Y")).toBe("Dd9jKF6iv1Y");
     expect(alaska?.poster).toBeTruthy();
   });
   it("gives GOLDFISH its YouTube link, concept film category and cover", () => {
