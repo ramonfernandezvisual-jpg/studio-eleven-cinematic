@@ -5,18 +5,18 @@ const titles = () => projects.map(({ title }) => title);
 const ids = () => projects.map(({ id }) => id);
 
 describe("project configuration", () => {
-  it("keeps the requested seven projects in the gallery order, Alaska first", () => {
-    expect(titles()).toEqual(["Alaska", "THE SILENT GUARDS", "Drugstore", "Nico and the Roof Monster", "27 | Wes Anderson Style Short Film", "The perfect plan", "Barcino Nº 29"]);
+  it("keeps the requested eight projects in the gallery order, Alaska first", () => {
+    expect(titles()).toEqual(["Alaska", "THE SILENT GUARDS", "Drugstore", "GOLDFISH", "Nico and the Roof Monster", "27 | Wes Anderson Style Short Film", "The perfect plan", "Barcino Nº 29"]);
   });
-  it("puts Alaska first, Drugstore in the third slot, Nico in the fourth and Barcino last", () => {
-    expect(ids().slice(2, 4)).toEqual(["drugstore", "nico"]);
+  it("puts Alaska first, Drugstore in the third slot, GOLDFISH in the fourth, Nico in the fifth and Barcino last", () => {
+    expect(ids().slice(2, 5)).toEqual(["drugstore", "goldfish", "nico"]);
     expect(ids().at(-1)).toBe("barcino");
   });
   it("uses vertical format only for Silence Guards", () => {
     expect(projects.filter(({ format }) => format === "vertical").map(({ id }) => id)).toEqual(["silence-guards"]);
   });
   it("has playable links for every project", () => {
-    expect(projects.filter(({ videoUrl }) => videoUrl !== "").map(({ id }) => id)).toEqual(["alaska", "silence-guards", "drugstore", "nico", "wes", "moda-arquitectura", "barcino"]);
+    expect(projects.filter(({ videoUrl }) => videoUrl !== "").map(({ id }) => id)).toEqual(["alaska", "silence-guards", "drugstore", "goldfish", "nico", "wes", "moda-arquitectura", "barcino"]);
   });
   it("gives The perfect plan the requested link, English name, fashion film category and cover", () => {
     const plan = projects.find((p) => p.id === "moda-arquitectura");
@@ -32,6 +32,13 @@ describe("project configuration", () => {
     expect(alaska?.videoUrl).toBe("https://youtu.be/G11BblvZS8k");
     expect(youtubeId("https://youtu.be/G11BblvZS8k")).toBe("G11BblvZS8k");
     expect(alaska?.poster).toBeTruthy();
+  });
+  it("gives GOLDFISH its YouTube link, concept film category and cover", () => {
+    const g = projects.find((p) => p.id === "goldfish");
+    expect(g?.tag).toEqual({ es: "Film conceptual", en: "Concept film" });
+    expect(g?.videoUrl).toBe("https://youtu.be/LeUakyVRaJo");
+    expect(youtubeId("https://youtu.be/LeUakyVRaJo")).toBe("LeUakyVRaJo");
+    expect(g?.poster).toBeTruthy();
   });
   it("gives the Barcino ad the requested YouTube link", () => {
     expect(projects.find((p) => p.id === "barcino")?.videoUrl).toBe("https://youtu.be/4Y3LLGwufhk");
