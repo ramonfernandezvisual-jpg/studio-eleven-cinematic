@@ -1,8 +1,8 @@
 export type Locale = "es" | "en";
 export const LANGUAGE_KEY = "studio-eleven-language";
-export function resolveLocale(saved: string | null, browser: string): Locale {
+export function resolveLocale(saved: string | null, _browser: string): Locale {
   if (saved === "es" || saved === "en") return saved;
-  return browser.toLowerCase().startsWith("es") ? "es" : "en";
+  return "en";
 }
 export const translations = {
   es: {
