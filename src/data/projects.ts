@@ -5,7 +5,7 @@ const nicoPoster = "/posters/nico-poster.webp";
 const barcinoPoster = "/posters/barcino-poster.webp";
 const perfectPlanPoster = "/posters/perfect-plan-poster.webp";
 const alaskaPoster = "/posters/alaska-poster.webp";
-const goldfishPoster = "/posters/goldfish-poster-frame.webp";
+const goldfishPoster = "/posters/goldfish-poster-v3.webp";
 import type { Locale } from "@/i18n/translations";
 export interface Project {
   id: string;
