@@ -17,7 +17,7 @@ export interface Project {
 }
 export const TRAILER_FULL_URL = "";
 export const projects: Project[] = [
-  { id: "alaska", title: "Alaska", tag: { es: "Film conceptual", en: "Concept film" }, format: "horizontal", videoUrl: "https://youtu.be/G11BblvZS8k", poster: alaskaPoster },
+  { id: "alaska", title: "Alaska", tag: { es: "Film conceptual", en: "Concept film" }, format: "horizontal", videoUrl: "https://youtu.be/Dd9jKF6iv1Y", poster: alaskaPoster },
   { id: "silence-guards", title: "THE SILENT GUARDS", tag: { es: "Spot · Perfume", en: "Ad · Perfume" }, format: "vertical", videoUrl: "https://youtube.com/shorts/AgrxLTd_xc4", poster: silencePoster },
   { id: "drugstore", title: "Drugstore", tag: { es: "Spot · Homenaje a Levi's", en: "Ad · Levi's homage" }, format: "horizontal", videoUrl: "https://youtu.be/TAa3UVsvlIM", poster: drugstorePoster },
   { id: "goldfish", title: "GOLDFISH", tag: { es: "Film conceptual", en: "Concept film" }, format: "horizontal", videoUrl: "https://youtu.be/LeUakyVRaJo", poster: goldfishPoster },
